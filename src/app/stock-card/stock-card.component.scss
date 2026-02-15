@@ -1,0 +1,45 @@
+.card {
+  padding: 1rem 1.25rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  background: #fff;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  .symbol {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #1a1a2e;
+  }
+
+  .name {
+    color: #666;
+    font-size: 0.9rem;
+  }
+
+  .price {
+    font-weight: 600;
+    margin-left: auto;
+  }
+
+  .change {
+    font-size: 0.875rem;
+    font-weight: 500;
+
+    &.positive {
+      color: #0d9488;
+    }
+
+    &.negative {
+      color: #dc2626;
+    }
+  }
+}

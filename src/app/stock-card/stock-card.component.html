@@ -1,0 +1,10 @@
+<div class="card">
+  <span class="symbol">{{ stock.symbol }}</span>
+  <span class="name">{{ stock.name }}</span>
+  <span class="price">${{ stock.price | number : '1.2-2' }}</span>
+  @if (stock.change !== undefined) {
+    <span class="change" [class.positive]="stock.change >= 0" [class.negative]="stock.change < 0">
+      {{ stock.change >= 0 ? '+' : '' }}{{ stock.change | number : '1.2-2' }}%
+    </span>
+  }
+</div>

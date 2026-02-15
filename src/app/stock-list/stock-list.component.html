@@ -1,0 +1,8 @@
+<section class="stock-list">
+  <h2>Stocks</h2>
+  <div class="cards">
+    @for (stock of stocks; track stock.id) {
+      <app-stock-card [stock]="stock" />
+    }
+  </div>
+</section>
