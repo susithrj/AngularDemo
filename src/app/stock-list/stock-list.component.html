@@ -1,8 +1,10 @@
 <section class="stock-list">
   <h2>Stocks</h2>
   <div class="cards">
-    @for (stock of stocks; track stock.id) {
-      <app-stock-card [stock]="stock" />
-    }
+    <!-- Step 5: *ngFor renders one StockCard per stock; [stock] passes data parent → child -->
+    <app-stock-card
+      *ngFor="let stock of stocks; trackBy: trackByStockId"
+      [stock]="stock"
+    />
   </div>
 </section>
